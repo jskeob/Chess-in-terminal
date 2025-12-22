@@ -1,1 +1,1 @@
-# chess-ai-terminal
+# chess-in-the-terminal
